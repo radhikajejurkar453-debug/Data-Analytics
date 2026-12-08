@@ -1,0 +1,67 @@
+# Key Findings – Company Layoffs Data Analysis
+
+## 1. Dataset Overview
+- Total records: 2,361
+- Unique companies: 1,893
+- Industries represented: 32
+- Countries represented: 60
+- Total recorded layoffs: 386,379
+- Date range: March 11, 2020 – March 6, 2023
+
+## 2. Company Analysis
+- Amazon recorded the highest total layoffs, with 18,150 employees.
+- Google recorded 12,000 layoffs.
+- Meta recorded 11,000 layoffs.
+- Salesforce recorded 10,090 layoffs.
+- Microsoft and Philips each recorded 10,000 layoffs.
+
+## 3. Industry Analysis
+- Consumer industry recorded the highest layoffs, with 46,682.
+- Retail followed with 43,613 layoffs.
+- Other industries recorded 36,289 layoffs.
+- Transportation recorded 31,998 layoffs.
+- Finance recorded 28,344 layoffs.
+
+## 4. Country Analysis
+- United States recorded the highest layoffs, with 256,474.
+- India ranked second, with 35,993 layoffs.
+- Netherlands recorded 17,220 layoffs.
+- Sweden recorded 11,264 layoffs.
+- Brazil recorded 10,691 layoffs.
+
+## 5. Yearly Analysis
+- 2022 recorded the highest total layoffs, with 161,711.
+- 2023 recorded 127,277 layoffs in the available data.
+- 2020 recorded 81,068 layoffs.
+- 2021 recorded 15,823 layoffs.
+
+Note: The 2023 data only covers January to March 6, so it is not a complete year.
+
+## 6. Company Stage Analysis
+- Post-IPO companies recorded the highest layoffs, with 204,882.
+- Unknown funding stage recorded 41,016 layoffs.
+- Acquired companies recorded 29,176 layoffs.
+- Series C companies recorded 20,017 layoffs.
+- Series D companies recorded 19,225 layoffs.
+
+## 7. Monthly Analysis
+- January 2023 recorded the highest monthly layoffs, with 84,714.
+- November 2022 followed with 53,751 layoffs.
+- February 2023 recorded 38,093 layoffs.
+- April 2020 recorded 26,710 layoffs.
+- May 2020 recorded 25,804 layoffs.
+
+## 8. Companies With 100% Layoffs
+The dataset includes companies where the reported percentage of employees laid off was 100%.
+
+Examples include:
+- Katerra – 2,434 employees
+- Butler Hospitality – 1,000 employees
+- Deliv – 669 employees
+- Jump – 500 employees
+- SEND – 300 employees
+
+## 9. Conclusion
+The analysis shows that layoffs were concentrated in certain companies, industries and countries. The United States accounted for the largest number of recorded layoffs, while the Consumer and Retail industries were among the most affected. The year 2022 had the highest recorded layoffs, and January 2023 was the highest month in the dataset.
+
+This project provided practical experience in SQL data exploration, aggregation, grouping, date analysis, rolling totals and ranking using window functions.
