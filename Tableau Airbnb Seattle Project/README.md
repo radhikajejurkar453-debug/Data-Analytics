@@ -72,6 +72,7 @@ The dashboard shows that one-bedroom properties are the most common, while large
 This project demonstrates how Tableau can be used to transform raw data into meaningful visualizations and interactive dashboards that support data-driven analysis.
 
 ## Dashboard Preview
+![Seattle Airbnb Tableau Dashboard](dashboard.png)
 
 The dashboard combines five visualizations:
 - Average Price Per Bedroom
